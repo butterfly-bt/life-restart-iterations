@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LifeRestart" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#24221F</item>
+        <item name="android:navigationBarColor">#FFFDF8</item>
+        <item name="android:windowBackground">#F5F2EB</item>
+    </style>
+</resources>
