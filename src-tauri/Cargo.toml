@@ -1,6 +1,6 @@
 [package]
 name = "life-restart"
-version = "0.0.7"
+version = "0.0.8"
 description = "纯文字人生重启模拟器（都市人生 + 修仙人生）"
 authors = ["WorkBuddy"]
 edition = "2021"

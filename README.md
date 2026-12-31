@@ -1,24 +1,28 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.7** · 第 7 轮迭代：电脑端改用Tauri
+当前版本：**v0.0.8** · 第 8 轮迭代：修仙模式
 
-“电脑端用 tauri”，桌面壳从 Electron 切换为 Tauri 2，保留 APK 打包，新增资源同步与 Windows 交叉编译配置
+新增独立“修仙模式”（独立存档、九属性、六境界、闭关/突破/战斗、1000 事件/400 功法/150 天赋/14 结局），主菜单双入口
 
 ## 本代更新文件
 
-- `package.json`
-- `src-tauri/Cargo.lock`
-- `src-tauri/Cargo.toml`
-- `src-tauri/build.rs`
-- `src-tauri/capabilities/default.json`
-- `src-tauri/icons/128x128.png`
-- `src-tauri/icons/256x256.png`
-- `src-tauri/icons/32x32.png`
-- `src-tauri/icons/512x512.png`
-- `src-tauri/icons/icon.ico`
-- `src-tauri/src/main.rs`
-- `src-tauri/tauri.conf.json`
-- `tools/sync-dist.sh`
+- `css/style.css`
+- `index.html`
+- `js/app.js`
+- `js/desktop.js`
+- `js/xx-app.js`
+- `js/xx-data.js`
+- `js/xx-engine.js`
+- `js/xx-events.js`
+- `js/xx-talents.js`
+- `js/xx-techniques.js`
+- `tests/verify_v2.py`
+- `tests/verify_xiuxian.py`
+- `tools/gen_xx_core.js`
+- `tools/gen_xx_events.js`
+- `tools/seed_events.json`
+- `tools/seed_talents.json`
+- `tools/seed_tech.json`
 
 ## 运行与构建
 
@@ -35,4 +39,5 @@
 - v0.0.4 · 稳定性验收
 - v0.0.5 · 电脑版双栏+Windows exe
 - v0.0.6 · 都市扩展：300事件+负债出轨
-- **v0.0.7** · 电脑端改用Tauri
+- v0.0.7 · 电脑端改用Tauri
+- **v0.0.8** · 修仙模式

@@ -1,0 +1,2384 @@
+[
+ {
+  "name": "青莲剑诀",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "太虚剑典",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "落英剑法",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "流云剑法",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "清风剑诀",
+  "school": "剑修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "斩月剑法",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "破军剑诀",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "寒霜剑法",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "烈焰剑诀",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "惊雷剑法",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万剑归宗",
+  "school": "剑修",
+  "grade": "仙",
+  "tendency": "正"
+ },
+ {
+  "name": "独孤九剑",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "心剑通明",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "血剑诀",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "噬魂剑法",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔剑斩天",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "幽冥剑诀",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀生剑道",
+  "school": "剑修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "无情剑诀",
+  "school": "剑修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "流水剑意",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "落霞剑法",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "铁剑诀",
+  "school": "剑修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "断岳剑法",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "飞星剑诀",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "青霜剑法",
+  "school": "剑修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "霸刀诀",
+  "school": "刀修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "狂风刀法",
+  "school": "刀修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "裂地刀诀",
+  "school": "刀修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "断水刀法",
+  "school": "刀修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "血刀经",
+  "school": "刀修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔刀噬心",
+  "school": "刀修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "斩龙刀诀",
+  "school": "刀修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "雷霆刀法",
+  "school": "刀修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "寒月刀诀",
+  "school": "刀修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "烈火刀法",
+  "school": "刀修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "铁血刀经",
+  "school": "刀修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "碎星刀诀",
+  "school": "刀修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "疾风刀法",
+  "school": "刀修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "重刀诀",
+  "school": "刀修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "双刀流",
+  "school": "刀修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "玄龟炼体功",
+  "school": "体修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "金刚不坏体",
+  "school": "体修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "不灭金身",
+  "school": "体修",
+  "grade": "仙",
+  "tendency": "正"
+ },
+ {
+  "name": "龙象般若功",
+  "school": "体修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "铁布衫",
+  "school": "体修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "铜皮铁骨",
+  "school": "体修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "九转金身",
+  "school": "体修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "血魔炼体",
+  "school": "体修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "噬灵体术",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "万毒不侵体",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "星辰炼体",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "雷霆淬体",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "寒冰炼体",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "火焰炼体",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "巨力诀",
+  "school": "体修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "磐石功",
+  "school": "体修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "疾风体术",
+  "school": "体修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "钢骨诀",
+  "school": "体修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "气血诀",
+  "school": "体修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "混元体术",
+  "school": "体修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "崩山拳",
+  "school": "拳修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "破空拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "碎星拳",
+  "school": "拳修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "烈阳拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "寒冰拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "雷罡拳",
+  "school": "拳修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "魔煞拳",
+  "school": "拳修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "铁拳诀",
+  "school": "拳修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "百步神拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "太极拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "龙形拳",
+  "school": "拳修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "虎啸拳",
+  "school": "拳修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "如来神掌",
+  "school": "掌修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "降龙掌",
+  "school": "掌修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "寒冰掌",
+  "school": "掌修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "烈焰掌",
+  "school": "掌修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "毒煞掌",
+  "school": "掌修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔影掌",
+  "school": "掌修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "清风掌",
+  "school": "掌修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "碎心掌",
+  "school": "掌修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "一阳指",
+  "school": "指修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "六脉神剑指",
+  "school": "指修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "寒冰指",
+  "school": "指修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "灭魂指",
+  "school": "指修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "穿心指",
+  "school": "指修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "金刚指",
+  "school": "指修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "幻影指",
+  "school": "指修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "毒指",
+  "school": "指修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "旋风腿",
+  "school": "腿修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "裂地腿",
+  "school": "腿修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "雷影腿",
+  "school": "腿修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "魔影腿",
+  "school": "腿修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "飞燕腿",
+  "school": "腿修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "碎骨腿",
+  "school": "腿修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "九转还魂丹经",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "太清丹经",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "神农丹诀",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "丹道真解",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "百草丹经",
+  "school": "丹修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "毒丹秘录",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔丹经",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "血丹诀",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "疗伤丹经",
+  "school": "丹修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "筑基丹方",
+  "school": "丹修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "结金丹诀",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "元婴丹经",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "化神丹诀",
+  "school": "丹修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "长生丹经",
+  "school": "丹修",
+  "grade": "仙",
+  "tendency": "正"
+ },
+ {
+  "name": "聚灵丹诀",
+  "school": "丹修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "洗髓丹经",
+  "school": "丹修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "淬体丹诀",
+  "school": "丹修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "养神丹经",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "破境丹诀",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "丹心通明",
+  "school": "丹修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "炼器真解",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万宝诀",
+  "school": "器修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "器道通明",
+  "school": "器修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "飞剑炼制术",
+  "school": "器修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "法宝淬炼诀",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "魔器炼制",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血炼术",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂器诀",
+  "school": "器修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "灵器谱",
+  "school": "器修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "阵器合一",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "器灵培育",
+  "school": "器修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "炼器入门",
+  "school": "器修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "宝器诀",
+  "school": "器修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "器道真解",
+  "school": "器修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "天工开物",
+  "school": "器修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "太虚符箓真解",
+  "school": "符修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万符诀",
+  "school": "符修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "符道通明",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础符箓",
+  "school": "符修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "爆裂符经",
+  "school": "符修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "困阵符诀",
+  "school": "符修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷符诀",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "火符诀",
+  "school": "符修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "冰符诀",
+  "school": "符修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "魔符经",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血符诀",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂符经",
+  "school": "符修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "符阵合一",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "灵符谱",
+  "school": "符修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "符道真解",
+  "school": "符修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "万阵诀",
+  "school": "阵修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "太虚阵经",
+  "school": "阵修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "阵道通明",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础阵法",
+  "school": "阵修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "杀阵诀",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "困阵诀",
+  "school": "阵修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "幻阵经",
+  "school": "阵修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "魔阵经",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血阵诀",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂阵经",
+  "school": "阵修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "阵器合一",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "空间阵诀",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "时间阵经",
+  "school": "阵修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "因果阵诀",
+  "school": "阵修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "阵道真解",
+  "school": "阵修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "万兽诀",
+  "school": "御兽",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "御兽真解",
+  "school": "御兽",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "灵兽谱",
+  "school": "御兽",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "妖兽驯服术",
+  "school": "御兽",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "魔兽诀",
+  "school": "御兽",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血兽经",
+  "school": "御兽",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "龙兽诀",
+  "school": "御兽",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "凤兽诀",
+  "school": "御兽",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "兽魂诀",
+  "school": "御兽",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "御虫术",
+  "school": "御兽",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "灵宠培育",
+  "school": "御兽",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "兽道通明",
+  "school": "御兽",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "傀儡真解",
+  "school": "傀儡",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万傀诀",
+  "school": "傀儡",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "魔傀经",
+  "school": "傀儡",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血傀术",
+  "school": "傀儡",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂傀诀",
+  "school": "傀儡",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础傀儡术",
+  "school": "傀儡",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "灵傀谱",
+  "school": "傀儡",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "傀道通明",
+  "school": "傀儡",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "天魔琴音",
+  "school": "音修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "清心音诀",
+  "school": "音修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万音诀",
+  "school": "音修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "魔音贯耳",
+  "school": "音修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础音诀",
+  "school": "音修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "音道通明",
+  "school": "音修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "幻音诀",
+  "school": "音修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "音杀诀",
+  "school": "音修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "万毒真经",
+  "school": "毒修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "毒道通明",
+  "school": "毒修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础毒诀",
+  "school": "毒修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "血毒经",
+  "school": "毒修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "蛊毒术",
+  "school": "毒修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "毒丹诀",
+  "school": "毒修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "毒符诀",
+  "school": "毒修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "毒阵诀",
+  "school": "毒修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "毒体诀",
+  "school": "毒修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "毒兽诀",
+  "school": "毒修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "媚道真解",
+  "school": "媚术",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "天魔媚术",
+  "school": "媚术",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础媚术",
+  "school": "媚术",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻媚诀",
+  "school": "媚术",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "情蛊术",
+  "school": "媚术",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "媚心诀",
+  "school": "媚术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "幽冥鬼道",
+  "school": "鬼修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "万鬼诀",
+  "school": "鬼修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼道通明",
+  "school": "鬼修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础鬼诀",
+  "school": "鬼修",
+  "grade": "黄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼符诀",
+  "school": "鬼修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼阵诀",
+  "school": "鬼修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼器诀",
+  "school": "鬼修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼丹诀",
+  "school": "鬼修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼体诀",
+  "school": "鬼修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂鬼诀",
+  "school": "鬼修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼兽诀",
+  "school": "鬼修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "鬼道真解",
+  "school": "鬼修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "万魔噬心大法",
+  "school": "魔修",
+  "grade": "仙",
+  "tendency": "魔"
+ },
+ {
+  "name": "天魔功",
+  "school": "魔修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔道真解",
+  "school": "魔修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "血魔经",
+  "school": "魔修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔心诀",
+  "school": "魔修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔体诀",
+  "school": "魔修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔符诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔阵诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔器诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔丹诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔音诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔毒诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔剑诀",
+  "school": "魔修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔刀诀",
+  "school": "魔修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔拳诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔掌诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔指诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔腿诀",
+  "school": "魔修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔道通明",
+  "school": "魔修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魔道入门",
+  "school": "魔修",
+  "grade": "黄",
+  "tendency": "魔"
+ },
+ {
+  "name": "大日如来经",
+  "school": "佛修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "金刚经",
+  "school": "佛修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "佛道真解",
+  "school": "佛修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础佛诀",
+  "school": "佛修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "佛心诀",
+  "school": "佛修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "佛体诀",
+  "school": "佛修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "佛符诀",
+  "school": "佛修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "佛阵诀",
+  "school": "佛修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "佛音诀",
+  "school": "佛修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "佛道通明",
+  "school": "佛修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "浩然正气诀",
+  "school": "儒修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "儒道真解",
+  "school": "儒修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础儒诀",
+  "school": "儒修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "儒心诀",
+  "school": "儒修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "儒符诀",
+  "school": "儒修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "儒道通明",
+  "school": "儒修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "九霄雷法",
+  "school": "雷修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万雷诀",
+  "school": "雷修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "雷道通明",
+  "school": "雷修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础雷诀",
+  "school": "雷修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷体诀",
+  "school": "雷修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "雷符诀",
+  "school": "雷修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷阵诀",
+  "school": "雷修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷器诀",
+  "school": "雷修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷丹诀",
+  "school": "雷修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "雷道真解",
+  "school": "雷修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "焚天离火诀",
+  "school": "火修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万火诀",
+  "school": "火修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "火道通明",
+  "school": "火修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础火诀",
+  "school": "火修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "火体诀",
+  "school": "火修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "火符诀",
+  "school": "火修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "火阵诀",
+  "school": "火修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "火器诀",
+  "school": "火修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "火丹诀",
+  "school": "火修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "火道真解",
+  "school": "火修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "玄冰诀",
+  "school": "冰修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万冰诀",
+  "school": "冰修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "冰道通明",
+  "school": "冰修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础冰诀",
+  "school": "冰修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "冰体诀",
+  "school": "冰修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "冰符诀",
+  "school": "冰修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "冰阵诀",
+  "school": "冰修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "冰道真解",
+  "school": "冰修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "狂风诀",
+  "school": "风修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万风诀",
+  "school": "风修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "风道通明",
+  "school": "风修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础风诀",
+  "school": "风修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "风体诀",
+  "school": "风修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "风道真解",
+  "school": "风修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "厚土诀",
+  "school": "土修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万土诀",
+  "school": "土修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "土道通明",
+  "school": "土修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础土诀",
+  "school": "土修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "土体诀",
+  "school": "土修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "土道真解",
+  "school": "土修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "青木诀",
+  "school": "木修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万木诀",
+  "school": "木修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "木道通明",
+  "school": "木修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础木诀",
+  "school": "木修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "木体诀",
+  "school": "木修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "木道真解",
+  "school": "木修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "玄水诀",
+  "school": "水修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万水诀",
+  "school": "水修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "水道通明",
+  "school": "水修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础水诀",
+  "school": "水修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "水体诀",
+  "school": "水修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "水道真解",
+  "school": "水修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "庚金诀",
+  "school": "金修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "万金诀",
+  "school": "金修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "金道通明",
+  "school": "金修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础金诀",
+  "school": "金修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "金体诀",
+  "school": "金修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "金道真解",
+  "school": "金修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "太虚空间诀",
+  "school": "空间",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万空诀",
+  "school": "空间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "空间道通明",
+  "school": "空间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础空间诀",
+  "school": "空间",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "空间体诀",
+  "school": "空间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "空间符诀",
+  "school": "空间",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "空间阵诀",
+  "school": "空间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "空间道真解",
+  "school": "空间",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "光阴逆流术",
+  "school": "时间",
+  "grade": "仙",
+  "tendency": "正"
+ },
+ {
+  "name": "万时诀",
+  "school": "时间",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "时间道通明",
+  "school": "时间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础时间诀",
+  "school": "时间",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "时间体诀",
+  "school": "时间",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "时间道真解",
+  "school": "时间",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "因果轮回经",
+  "school": "因果",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万因诀",
+  "school": "因果",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "因果道通明",
+  "school": "因果",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础因果诀",
+  "school": "因果",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "因果体诀",
+  "school": "因果",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "因果符诀",
+  "school": "因果",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "因果阵诀",
+  "school": "因果",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "因果道真解",
+  "school": "因果",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "杀生剑道",
+  "school": "杀道",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "万杀诀",
+  "school": "杀道",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀道通明",
+  "school": "杀道",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础杀诀",
+  "school": "杀道",
+  "grade": "黄",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀体诀",
+  "school": "杀道",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀符诀",
+  "school": "杀道",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀阵诀",
+  "school": "杀道",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "杀道真解",
+  "school": "杀道",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "血魔经",
+  "school": "血修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "万血诀",
+  "school": "血修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血道通明",
+  "school": "血修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础血诀",
+  "school": "血修",
+  "grade": "黄",
+  "tendency": "魔"
+ },
+ {
+  "name": "血体诀",
+  "school": "血修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "血符诀",
+  "school": "血修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "血阵诀",
+  "school": "血修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "血道真解",
+  "school": "血修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "魂道真解",
+  "school": "魂修",
+  "grade": "天",
+  "tendency": "魔"
+ },
+ {
+  "name": "万魂诀",
+  "school": "魂修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂道通明",
+  "school": "魂修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "基础魂诀",
+  "school": "魂修",
+  "grade": "黄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂体诀",
+  "school": "魂修",
+  "grade": "地",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂符诀",
+  "school": "魂修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂阵诀",
+  "school": "魂修",
+  "grade": "玄",
+  "tendency": "魔"
+ },
+ {
+  "name": "魂道真解",
+  "school": "魂修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "万幻诀",
+  "school": "幻术",
+  "grade": "天",
+  "tendency": "中"
+ },
+ {
+  "name": "幻道通明",
+  "school": "幻术",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "基础幻诀",
+  "school": "幻术",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻体诀",
+  "school": "幻术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻符诀",
+  "school": "幻术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻阵诀",
+  "school": "幻术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻音诀",
+  "school": "幻术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "幻道真解",
+  "school": "幻术",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "万遁诀",
+  "school": "遁术",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "遁道通明",
+  "school": "遁术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "基础遁诀",
+  "school": "遁术",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "遁体诀",
+  "school": "遁术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "遁符诀",
+  "school": "遁术",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "遁道真解",
+  "school": "遁术",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "天机诀",
+  "school": "卜算",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万卜诀",
+  "school": "卜算",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "卜道通明",
+  "school": "卜算",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "基础卜诀",
+  "school": "卜算",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "卜符诀",
+  "school": "卜算",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "卜道真解",
+  "school": "卜算",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "医道真解",
+  "school": "医修",
+  "grade": "天",
+  "tendency": "正"
+ },
+ {
+  "name": "万医诀",
+  "school": "医修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "医道通明",
+  "school": "医修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "基础医诀",
+  "school": "医修",
+  "grade": "黄",
+  "tendency": "正"
+ },
+ {
+  "name": "医体诀",
+  "school": "医修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "医符诀",
+  "school": "医修",
+  "grade": "玄",
+  "tendency": "正"
+ },
+ {
+  "name": "医丹诀",
+  "school": "医修",
+  "grade": "地",
+  "tendency": "正"
+ },
+ {
+  "name": "医道真解",
+  "school": "医修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "阴阳双修诀",
+  "school": "双修",
+  "grade": "天",
+  "tendency": "中"
+ },
+ {
+  "name": "万双诀",
+  "school": "双修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "双修道通明",
+  "school": "双修",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "基础双修诀",
+  "school": "双修",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "双修体诀",
+  "school": "双修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "双修道真解",
+  "school": "双修",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "万法归宗",
+  "school": "杂学",
+  "grade": "仙",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学真解",
+  "school": "杂学",
+  "grade": "地",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学通明",
+  "school": "杂学",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "基础杂学",
+  "school": "杂学",
+  "grade": "黄",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学体诀",
+  "school": "杂学",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学符诀",
+  "school": "杂学",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学阵诀",
+  "school": "杂学",
+  "grade": "玄",
+  "tendency": "中"
+ },
+ {
+  "name": "杂学道真解",
+  "school": "杂学",
+  "grade": "地",
+  "tendency": "中"
+ }
+]
