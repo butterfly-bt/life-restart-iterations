@@ -1,20 +1,17 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.9** · 第 9 轮迭代：修仙种子扩写+突破逻辑
+当前版本：**v0.0.10** · 第 10 轮迭代：都市三bug硬规则修复
 
-修仙事件种子去重扩写、每个事件加闭关选项、检查六个突破阈值与“满修必须突破/闭关不可跳过”逻辑
+59 岁仍出小学事件、已婚仍催婚、负债无惩罚三个 bug 的硬字段修复（minAge/maxAge/requiresSingle/requiresDebt 等），200 局测试模式
 
 ## 本代更新文件
 
-- `js/xx-app.js`
-- `js/xx-data.js`
-- `js/xx-engine.js`
-- `js/xx-events.js`
-- `js/xx-talents.js`
-- `js/xx-techniques.js`
-- `tests/verify_xiuxian.py`
-- `tools/gen_xx_core.js`
-- `tools/gen_xx_events.js`
+- `js/app.js`
+- `js/engine.js`
+- `js/testmode.js`
+- `tests/verify_city_hardrules.py`
+- `tests/verify_stability.py`
+- `tests/verify_v2.py`
 
 ## 运行与构建
 
@@ -33,4 +30,5 @@
 - v0.0.6 · 都市扩展：300事件+负债出轨
 - v0.0.7 · 电脑端改用Tauri
 - v0.0.8 · 修仙模式
-- **v0.0.9** · 修仙种子扩写+突破逻辑
+- v0.0.9 · 修仙种子扩写+突破逻辑
+- **v0.0.10** · 都市三bug硬规则修复
