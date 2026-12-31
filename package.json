@@ -1,0 +1,62 @@
+{
+  "name": "life-restart-simulator",
+  "productName": "人生重启模拟器",
+  "version": "0.0.5",
+  "description": "纯文字人生重启模拟器：都市人生与修仙人生双模式，手机 APK 与 Tauri 桌面版共用同一套 Web 源码",
+  "main": "desktop/main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win portable --x64",
+    "dist:win-installer": "electron-builder --win nsis --x64",
+    "tauri": "tauri",
+    "sync:dist": "bash tools/sync-dist.sh",
+    "dist:tauri": "bash tools/sync-dist.sh && tauri build",
+    "dist:win-tauri": "bash tools/sync-dist.sh && cargo xwin build --release --target x86_64-pc-windows-msvc --manifest-path src-tauri/Cargo.toml",
+    "dist:win-msvc-dev": "bash tools/sync-dist.sh && tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "com.workbuddy.liferestart",
+    "productName": "人生重启模拟器",
+    "directories": {
+      "output": "desktop/dist"
+    },
+    "files": [
+      "index.html",
+      "css/**/*",
+      "js/**/*",
+      "desktop/main.js",
+      "package.json",
+      "!node_modules/**/*",
+      "!android/**/*",
+      "!tests/**/*"
+    ],
+    "asar": true,
+    "compression": "store",
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "人生重启模拟器-${version}-portable.exe"
+    },
+    "portable": {
+      "artifactName": "人生重启模拟器-${version}-portable.exe"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "artifactName": "人生重启模拟器-${version}-setup.exe"
+    }
+  }
+}
