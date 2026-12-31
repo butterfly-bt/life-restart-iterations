@@ -1,19 +1,26 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.5** · 第 5 轮迭代：电脑版双栏+Windows exe
+当前版本：**v0.0.6** · 第 6 轮迭代：都市扩展：300事件+负债出轨
 
-电脑版宽屏双栏、键盘快捷键、Windows exe 打包（Electron 优先方案）
+修复 50–60 岁跨阶段、补负债惩罚与已婚出轨事件、追加 200 条年度事件（总数 300+）、因果链扩到 48 条、测试模式
 
 ## 本代更新文件
 
-- `css/style.css`
-- `desktop/main.js`
 - `index.html`
+- `js/addon-child.js`
+- `js/addon-late.js`
+- `js/addon-lib.js`
+- `js/addon-mid.js`
+- `js/addon-middle.js`
+- `js/addon-old.js`
+- `js/addon-primary.js`
+- `js/addon-young.js`
+- `js/addon.js`
 - `js/app.js`
-- `js/desktop.js`
-- `package.json`
-- `tests/verify_desktop.py`
-- `tests/verify_electron.py`
+- `js/chains.js`
+- `js/data.js`
+- `js/engine.js`
+- `js/testmode.js`
 
 ## 运行与构建
 
@@ -28,4 +35,5 @@
 - v0.0.2 · 108天赋+100年度事件
 - v0.0.3 · 结婚误判结局修复
 - v0.0.4 · 稳定性验收
-- **v0.0.5** · 电脑版双栏+Windows exe
+- v0.0.5 · 电脑版双栏+Windows exe
+- **v0.0.6** · 都市扩展：300事件+负债出轨
