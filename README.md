@@ -1,28 +1,20 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.8** · 第 8 轮迭代：修仙模式
+当前版本：**v0.0.9** · 第 9 轮迭代：修仙种子扩写+突破逻辑
 
-新增独立“修仙模式”（独立存档、九属性、六境界、闭关/突破/战斗、1000 事件/400 功法/150 天赋/14 结局），主菜单双入口
+修仙事件种子去重扩写、每个事件加闭关选项、检查六个突破阈值与“满修必须突破/闭关不可跳过”逻辑
 
 ## 本代更新文件
 
-- `css/style.css`
-- `index.html`
-- `js/app.js`
-- `js/desktop.js`
 - `js/xx-app.js`
 - `js/xx-data.js`
 - `js/xx-engine.js`
 - `js/xx-events.js`
 - `js/xx-talents.js`
 - `js/xx-techniques.js`
-- `tests/verify_v2.py`
 - `tests/verify_xiuxian.py`
 - `tools/gen_xx_core.js`
 - `tools/gen_xx_events.js`
-- `tools/seed_events.json`
-- `tools/seed_talents.json`
-- `tools/seed_tech.json`
 
 ## 运行与构建
 
@@ -40,4 +32,5 @@
 - v0.0.5 · 电脑版双栏+Windows exe
 - v0.0.6 · 都市扩展：300事件+负债出轨
 - v0.0.7 · 电脑端改用Tauri
-- **v0.0.8** · 修仙模式
+- v0.0.8 · 修仙模式
+- **v0.0.9** · 修仙种子扩写+突破逻辑
