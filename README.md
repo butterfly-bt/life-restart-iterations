@@ -1,26 +1,16 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.2** · 第 2 轮迭代：108天赋+100年度事件
+当前版本：**v0.0.3** · 第 3 轮迭代：结婚误判结局修复
 
-扩展 108 个天赋、100 个年度事件种子、20+ 跨年因果链、测试模式一键模拟 100 局，重新打 APK
+修复“结婚后被判为结局”的严重 bug，结婚只写状态与因果标签，继续进入下一年
 
 ## 本代更新文件
 
-- `index.html`
 - `js/app.js`
-- `js/chains.js`
 - `js/data.js`
 - `js/engine.js`
-- `js/events-child.js`
-- `js/events-mid.js`
-- `js/events-old.js`
-- `js/events-school.js`
 - `js/events-young.js`
-- `js/events.js`
-- `js/talents.js`
-- `js/testmode.js`
-- `tests/verify.py`
-- `tests/verify_v2.py`
+- `tests/verify_marriage.py`
 
 ## 运行与构建
 
@@ -32,4 +22,5 @@
 ## 版本历史
 
 - v0.0.1 · 初始MVP（手机版+APK）
-- **v0.0.2** · 108天赋+100年度事件
+- v0.0.2 · 108天赋+100年度事件
+- **v0.0.3** · 结婚误判结局修复
