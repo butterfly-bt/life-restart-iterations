@@ -1,32 +1,30 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.6** · 第 6 轮迭代：都市扩展：300事件+负债出轨
+当前版本：**v0.0.7** · 第 7 轮迭代：电脑端改用Tauri
 
-修复 50–60 岁跨阶段、补负债惩罚与已婚出轨事件、追加 200 条年度事件（总数 300+）、因果链扩到 48 条、测试模式
+“电脑端用 tauri”，桌面壳从 Electron 切换为 Tauri 2，保留 APK 打包，新增资源同步与 Windows 交叉编译配置
 
 ## 本代更新文件
 
-- `index.html`
-- `js/addon-child.js`
-- `js/addon-late.js`
-- `js/addon-lib.js`
-- `js/addon-mid.js`
-- `js/addon-middle.js`
-- `js/addon-old.js`
-- `js/addon-primary.js`
-- `js/addon-young.js`
-- `js/addon.js`
-- `js/app.js`
-- `js/chains.js`
-- `js/data.js`
-- `js/engine.js`
-- `js/testmode.js`
+- `package.json`
+- `src-tauri/Cargo.lock`
+- `src-tauri/Cargo.toml`
+- `src-tauri/build.rs`
+- `src-tauri/capabilities/default.json`
+- `src-tauri/icons/128x128.png`
+- `src-tauri/icons/256x256.png`
+- `src-tauri/icons/32x32.png`
+- `src-tauri/icons/512x512.png`
+- `src-tauri/icons/icon.ico`
+- `src-tauri/src/main.rs`
+- `src-tauri/tauri.conf.json`
+- `tools/sync-dist.sh`
 
 ## 运行与构建
 
 - 网页版：直接用浏览器打开 `index.html`
 - Android：`bash android/build-apk.sh`（需要 Android SDK platforms;android-34 与 build-tools;34.0.0）；已构建的 APK 见 Releases
-- Windows 桌面版（Electron）：`npm install` 后执行 `npm run dist:win`；已构建的安装包见 Releases。
+- Windows 桌面版（Tauri 2）：`npm install` 后执行 `npm run dist:tauri`（等价于 `bash tools/sync-dist.sh && tauri build`）；已构建的安装包见 Releases。
 - 验收脚本：`python3 tests/verify*.py`
 
 ## 版本历史
@@ -36,4 +34,5 @@
 - v0.0.3 · 结婚误判结局修复
 - v0.0.4 · 稳定性验收
 - v0.0.5 · 电脑版双栏+Windows exe
-- **v0.0.6** · 都市扩展：300事件+负债出轨
+- v0.0.6 · 都市扩展：300事件+负债出轨
+- **v0.0.7** · 电脑端改用Tauri
