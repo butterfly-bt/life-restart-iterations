@@ -1,16 +1,15 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.3** · 第 3 轮迭代：结婚误判结局修复
+当前版本：**v0.0.4** · 第 4 轮迭代：稳定性验收
 
-修复“结婚后被判为结局”的严重 bug，结婚只写状态与因果标签，继续进入下一年
+稳定性验收与修复（结局判定、因果链真实生效、旧档容错、返回键、测试模式）
 
 ## 本代更新文件
 
+- `android/app/src/main/java/com/workbuddy/liferestart/MainActivity.java`
 - `js/app.js`
-- `js/data.js`
 - `js/engine.js`
-- `js/events-young.js`
-- `tests/verify_marriage.py`
+- `tests/verify_stability.py`
 
 ## 运行与构建
 
@@ -23,4 +22,5 @@
 
 - v0.0.1 · 初始MVP（手机版+APK）
 - v0.0.2 · 108天赋+100年度事件
-- **v0.0.3** · 结婚误判结局修复
+- v0.0.3 · 结婚误判结局修复
+- **v0.0.4** · 稳定性验收
