@@ -1,16 +1,25 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.10** · 第 10 轮迭代：都市三bug硬规则修复
+当前版本：**v0.0.11** · 第 11 轮迭代：职业系统
 
-59 岁仍出小学事件、已婚仍催婚、负债无惩罚三个 bug 的硬字段修复（minAge/maxAge/requiresSingle/requiresDebt 等），200 局测试模式
+新增完整职业系统（无业/在职/离职冷静期/退休硬状态、工资公式与年度结算、就职离职跳槽事件、事件硬过滤、日志与标签显示、200 局职业审计）
 
 ## 本代更新文件
 
+- `css/style.css`
+- `index.html`
+- `js/addon-job.js`
+- `js/addon-mid.js`
+- `js/addon-young.js`
+- `js/addon.js`
 - `js/app.js`
+- `js/data.js`
 - `js/engine.js`
+- `js/events-mid.js`
+- `js/events-young.js`
 - `js/testmode.js`
+- `tests/verify_career.py`
 - `tests/verify_city_hardrules.py`
-- `tests/verify_stability.py`
 - `tests/verify_v2.py`
 
 ## 运行与构建
@@ -31,4 +40,5 @@
 - v0.0.7 · 电脑端改用Tauri
 - v0.0.8 · 修仙模式
 - v0.0.9 · 修仙种子扩写+突破逻辑
-- **v0.0.10** · 都市三bug硬规则修复
+- v0.0.10 · 都市三bug硬规则修复
+- **v0.0.11** · 职业系统
