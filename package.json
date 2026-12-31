@@ -1,7 +1,7 @@
 {
   "name": "life-restart-simulator",
   "productName": "人生重启模拟器",
-  "version": "0.0.11",
+  "version": "0.0.12",
   "description": "纯文字人生重启模拟器：都市人生与修仙人生双模式，手机 APK 与 Tauri 桌面版共用同一套 Web 源码",
   "main": "desktop/main.js",
   "private": true,
