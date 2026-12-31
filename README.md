@@ -1,22 +1,26 @@
 # 人生重启模拟器
 
-当前版本：**v0.0.1** · 第 1 轮迭代：初始MVP（手机版+APK）
+当前版本：**v0.0.2** · 第 2 轮迭代：108天赋+100年度事件
 
-纯文字人生重启模拟器手机版 MVP（六维属性、天赋三选一、年度主事件、因果标签、多结局、localStorage 存档、打包 Android APK）
+扩展 108 个天赋、100 个年度事件种子、20+ 跨年因果链、测试模式一键模拟 100 局，重新打 APK
 
 ## 本代更新文件
 
-- `android/app/src/main/AndroidManifest.xml`
-- `android/app/src/main/java/com/workbuddy/liferestart/MainActivity.java`
-- `android/app/src/main/res/values/strings.xml`
-- `android/app/src/main/res/values/styles.xml`
-- `android/build-apk.sh`
-- `css/style.css`
 - `index.html`
 - `js/app.js`
+- `js/chains.js`
 - `js/data.js`
 - `js/engine.js`
+- `js/events-child.js`
+- `js/events-mid.js`
+- `js/events-old.js`
+- `js/events-school.js`
+- `js/events-young.js`
+- `js/events.js`
+- `js/talents.js`
+- `js/testmode.js`
 - `tests/verify.py`
+- `tests/verify_v2.py`
 
 ## 运行与构建
 
@@ -27,4 +31,5 @@
 
 ## 版本历史
 
-- **v0.0.1** · 初始MVP（手机版+APK）
+- v0.0.1 · 初始MVP（手机版+APK）
+- **v0.0.2** · 108天赋+100年度事件
